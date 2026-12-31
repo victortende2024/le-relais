@@ -1,0 +1,20 @@
+# Backend
+Backend/**/bin/
+Backend/**/obj/
+Backend/**/.vs/
+Backend/**/.vscode/
+Backend/**/*.user
+
+# Frontend
+Frontend/le_relais-fe/node_modules/
+Frontend/le_relais-fe/dist/
+Frontend/le_relais-fe/.env.local
+Frontend/le_relais-fe/.env.*.local
+
+# Compose
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db

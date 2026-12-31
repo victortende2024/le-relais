@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LeRelais.Api/LeRelais.Api.csproj" />
+    <Project Path="src/LeRelais.Domain/LeRelais.Domain.csproj" />
+    <Project Path="src/LeRelais.Infrastructure/LeRelais.Infrastructure.csproj" />
+  </Folder>
+</Solution>
