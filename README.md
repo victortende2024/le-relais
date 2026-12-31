@@ -17,6 +17,15 @@ Requirements:
 - ~2 GB free RAM for the SQL Server container
 - ~2 GB free disk
 
+### Changing the database password after a first run
+
+SQL Server stores the SA password in the master database inside the
+`lerelais-sql-data` volume. Changing `SA_PASSWORD` in `.env` after a first
+run has no effect until you wipe the volume:
+
+    docker compose down -v
+    docker compose up --build
+
 ```bash
 git clone https://github.com/victortende2024/le-relais
 cd le-relais
